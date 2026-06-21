@@ -1,0 +1,43 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset files (large CSVs)
+dataset/*.csv
+dataset/*.zip
+dataset/*.gz
+
+# Model artifacts
+models/*.pkl
+models/*.h5
+models/*.onnx
+
+# Log files
+logs/*.log
+logs/*.jsonl
+logs/*.txt
+
+# Reports / generated figures (optional to ignore, but clean)
+reports/*.png
+reports/*.json
+reports/*.csv
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
